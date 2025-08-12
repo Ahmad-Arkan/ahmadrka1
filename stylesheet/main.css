@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300&family=Roboto:wght@300;500&display=swap');
+
+*{
+    margin: 0;
+}
+
+.header{
+    background-color: rgba(0, 136, 255, 70%);
+    box-shadow: 2px 2px 9px rgba(0,0,0,0.8);
+    padding: 10px;
+    position: relative;
+}
+
+.header .title{
+    display: flex;
+    flex-direction: row;
+}
+
+.header h3{
+    font-family: 'Roboto', sans-serif;
+    text-align: left;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    text-shadow: 3px 2px 2px #808080;
+}
+
+
+
+
+
+.article .image .img {
+    width: 500px;
+    height: 500px;
+    margin-bottom: -1%;
+}
+
+.article .wellcomepage{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgba(0, 136, 255, 50%);
+}
+
+.article .wellcomepage .wellcometitle{
+    margin: 9%;
+    font-family: 'Roboto', sans-serif;
+    font-size: 200%;
+    display: flex;
+    flex-direction: column;
+    text-shadow: 3px 2px 2px #808080;
+}
+
+.article .wellcomepage .wellcometitle div{
+    display: flex;
+    margin-bottom: 10%;
+}
+
+.article .wellcomepage .wellcometitle .profile {
+    background-color: blue;
+    color: white;
+    font-size: 20px;
+    padding: 4%;
+    text-decoration: none;
+    border-radius: 10px;
+    box-shadow: 5px 5px 9px rgba(0,0,0,0.8);
+}
+
+
+
+
+
+.target {
+    background-color: rgba(0, 136, 255, 75%);
+}

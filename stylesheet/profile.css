@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300&family=Roboto:wght@300;500&display=swap');
+
+@keyframes foto {
+    to {
+        border-radius: 10px;
+    }
+}
+
+@keyframes brightness {
+    to {
+        color:rgba(0, 0, 0, 0.50);
+        background-color: rgba(0, 255, 255, 0.50);
+    }
+}
+
+*{
+    margin: 0;
+}
+
+.header{
+    background-color: rgba(0, 136, 255, 70%);
+    box-shadow: 5px 5px 9px rgba(0,0,0,0.8);
+    padding: 10px;
+    position: relative;
+}
+
+.header .title{
+    display: flex;
+    flex-direction: row;
+}
+
+.header h3{
+    font-family: 'Roboto', sans-serif;
+    text-align: left;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    text-shadow: 3px 2px 2px #808080;
+}
+
+
+
+
+
+.ketengah {
+    display: flex;
+    justify-content: center;
+    padding: 4%;
+    padding-bottom: 0%;
+}
+
+.pengenalan {
+    width: 30%;
+    height: 30%;
+    padding: 5%;
+    background-color: #0088ff40;
+    color: blue;
+    border-radius: 10px;
+    box-shadow: 5px 5px 9px rgba(0,0,0,0.8);
+    
+}
+
+.pengenalan .profil {
+    display: flex;
+    justify-content: center;
+}
+
+.pengenalan .foto {
+    width: 70%;
+    border-radius: 100%;
+    box-shadow: 2px 2px 5px #808080;
+}
+
+.pengenalan .foto:hover {
+    width: 70%;
+    box-shadow: 2px 2px 5px #808080;
+
+    animation-name: foto;
+    animation-duration: 0.2s;
+    animation-fill-mode: forwards;
+}
+
+.pengenalan .nama {
+    text-align: center;
+    padding-top: 10%;
+    font-family: 'Roboto', sans-serif;
+    color: black;
+    text-shadow: 2px 2px 3px #808080;
+}
+
+.artikel {
+    text-align: center;
+    padding: 5%;
+    border-radius: 10px;
+    font-family: 'Roboto', sans-serif;
+    color: black;
+    text-shadow: 2px 2px 3px #808080;
+    box-shadow: 5px 5px 9px rgba(0,0,0,0.8);
+    background-color: #0088ff40;
+}
+
+.artikel .judul {
+    margin-bottom: 6px;
+}
+
+.link {
+    text-decoration: none;
+    color: black;
+}
+
+.footer {
+    margin-top: 50px;
+    color: #ffffff;
+    background-color: rgb(0, 0, 150);
+    font-family: 'Roboto', sans-serif;
+}
+
+.footer .teks {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+    font-size: 15px;
+}
+
+.footer .teks .a {
+    text-decoration: none;
+    font-size: 10px;
+    padding: 12px;
+    color:black;
+    background-color: aqua;
+    border-radius: 10px;
+    text-align: right;
+}
+
+.footer .teks .a:hover {
+    text-decoration: none;
+    font-size: 10px;
+    padding: 12px;
+    color:black;
+    background-color: aqua;
+    border-radius: 10px;
+    text-align: right;
+
+    animation-name: brightness;
+    animation-duration: 0.2s;
+    animation-fill-mode: forwards;
+}
